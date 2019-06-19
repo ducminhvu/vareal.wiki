@@ -26,6 +26,6 @@ rvm install 2.6.3
 
 rvm use 2.6.3 --default
 
-### Check ruby version
+### Complete! You can check ruby version
 
 ruby -v
