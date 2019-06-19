@@ -40,6 +40,6 @@ gem install rails -v 5.2.3
 
 sudo apt-get install mysql-server mysql-client libmysqlclient-dev
 
-## HREF
+## href
 
 [Install Ruby On Rails on Ubuntu 16.04 Xenial Xerus](https://gorails.com/setup/ubuntu/16.04)
