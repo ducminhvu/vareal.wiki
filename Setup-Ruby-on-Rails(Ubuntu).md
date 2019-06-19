@@ -29,3 +29,10 @@ rvm use 2.6.3 --default
 ### Complete! You can check ruby version
 
 ruby -v
+
+## Installing Rails
+
+gem install bundler
+
+gem install rails -v 5.2.3
+
