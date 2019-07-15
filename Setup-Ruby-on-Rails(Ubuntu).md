@@ -42,6 +42,8 @@ sudo apt-get install mysql-server mysql-client libmysqlclient-dev
 
 sudo mysql_secure_installation
 
+CREATE USER 'username'@'localhost' IDENTIFIED BY 'password';
+
 GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';
 
 ## href
