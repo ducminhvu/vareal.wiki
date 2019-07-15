@@ -40,6 +40,7 @@ gem install rails -v 5.2.3
 
 sudo apt-get install mysql-server mysql-client libmysqlclient-dev
 
+change root password: sudo mysql_secure_installation
 
 ## href
 
